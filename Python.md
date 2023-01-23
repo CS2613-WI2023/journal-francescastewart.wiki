@@ -5,9 +5,15 @@ Python is simple and easy to use. When reading it, the syntax is very similar to
 The following are some features of python syntax that are unique to the language:
 1. You don't need to use brackets or semi-colons within a function. 
 2. Unlike other languages, indentation matters! Normally indenting is just used to make code more readable, but in python the indentation changes how the code functions. If you indent improperly, you will get errors.
-3. To run a program, you need to include the following somewhere in your code: ```python if __name__ == '__main__': ```
-4. Variable names assign the data type to themselves. For example, ```python name = "Fran" ``` will automatically save itself as a type String.
-There aren't many "rules" in Python.
+3. To run a program, you need to include the following somewhere in your code: 
+```python 
+if __name__ == '__main__': 
+```
+4. Variable names assign the data type to themselves. For example, the code below will automatically save itself as a type String.
+```python 
+name = "Fran" 
+``` 
+<br />There aren't many "rules" in Python other than the basics. This gives you a lot of 'free range' or 'independance' to do whatever you want with the language.
 ## Data Structures
 [<img width="500" alt="Screen Shot 2023-01-23 at 9 50 00 AM" src="https://user-images.githubusercontent.com/114447265/214056143-a042870e-e902-456b-9b9d-2f0066c6f576.png">](https://medium.com/better-ai/10-python-programming-jokes-that-will-make-you-lol-4549c7ae0b17)<br />
 My favourite part about python has to be how easy it is to work with data structures. Lists and Dictionaries come with built in functions to add, remove, update, and sort your data. These functionalities save lots of time.
