@@ -52,14 +52,23 @@ Just like lists, there are built in functions to access and change values in dic
 length = len(myCar)
 
 #To get the value of a dictionary, you can either access it at the key or use the get method.
-Model = myCar["model"]
+model = myCar["model"]
 #or
-Model = myCar.get("model")
+model = myCar.get("model")
 
 #You can get either the keys or values of a function by using keys() or values() functions, which both return a list.
 car = myCar.keys()
 fransCar = myCar.values()
+```
+Editing and adding keys/values to the dictionary are done the same way,
+```python
+#You can change a value by using it's key name
+myCar["model"] = "Elantra"
+myCar["color"] = "grey"
 
+#Or you can use update() to change the dictionary.
+myCar.update({"model":"Elantra"})
+myCar.update({"transmission" : "automatic"})
 ```
 
 ## Supported Paradigms
