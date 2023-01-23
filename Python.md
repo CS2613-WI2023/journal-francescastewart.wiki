@@ -15,7 +15,7 @@ name = "Fran"
 ``` 
 5. Comments are started with the # symbol
 6. Python can be executed directly in the terminal window.
-### If statements & loops
+
 ## Data Structures
 [<img width="500" alt="Screen Shot 2023-01-23 at 9 50 00 AM" src="https://user-images.githubusercontent.com/114447265/214056143-a042870e-e902-456b-9b9d-2f0066c6f576.png">](https://medium.com/better-ai/10-python-programming-jokes-that-will-make-you-lol-4549c7ae0b17)<br />
 My favourite part about python has to be how easy it is to work with data structures. Lists and Dictionaries come with built in functions to add, remove, update, and sort your data. These functionalities save lots of time.
@@ -150,7 +150,21 @@ class Dog(Animal):
         return super().__str__(self) + "{} is a dog.".format(self.name)
 ```
 ### Structured Programming
+Python supports structured programming by having if-else statements and loops.
+One cool structure is being able to search or loop through a data structure by using the values, not just the index. 
+``python
+#Using "in" keyword for selecting values
+x= "b"
+if x in "University":
+    return true
+else:
+    return false
 
+#Using "in" keyword to select each value in a structure
+sentence = ["This", "is", "an", "example"]
+for words in sentence:
+    print(word)
+``
 ### Functional Programming
 
 
