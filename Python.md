@@ -32,14 +32,44 @@ To remove an item, use the remove() function, writing the value of the element y
 ```python
 mySecondList.remove("World")
 ```
+
+
 ### Dictionaries
+Dictionaries store data in pairs. There is a key and a value for each spot in the dictionary. The key is a unique identification (meaning you cannot have duplicate key values)for each element in the dictionary. The values in a dictionary can be any data type. For example, you can have a string, integer, float, or even list as the value to a key in a dictionary! Python recognizes dictionaries as type <class 'dict'> To initialize a dictionary, follow the syntax = {key1 : value1, key2 : value2} Here is an example of dictionary:
+```python
+#Initializing a dictionary with values
+myCar = {"model" : "Sonata", "brand" : "Hyundai", "year" : 2015, "kilometers" : 160000}
+
+#Initializing an empty dictionary:
+myDictionary = {}
+
+#Using dict() constructor:
+thisDictionary = dict("Country" = "Canada", "City" = "Fredericton")
+```
+Just like lists, there are built in functions to access and change values in dictionaries. Here are some examples:
+```python
+#To determine the length of a dictionary, use the len() function.
+length = len(myCar)
+
+#To get the value of a dictionary, you can either access it at the key or use the get method.
+Model = myCar["model"]
+#or
+Model = myCar.get("model")
+
+#You can get either the keys or values of a function by using keys() or values() functions, which both return a list.
+car = myCar.keys()
+fransCar = myCar.values()
+
+```
 
 ## Supported Paradigms
 Here we discuss how you can use python. The answer is very broad since python is extremely versatile. You can basically use python for anything. There are no restrictions. Just a few examples of real world applications of python are [math, finance, web development, data science, and AI.](https://www.futurelearn.com/info/blog/what-is-python-used-for)
 ### Object-Oriented Programming in Python
 In python you have the option of using OO but you don't have to use it (unlike Java and C++).
 
+
 ## Under-the-hood
+
 
 ## Final Thoughts & References
 Overall I think python is a fantastic language to learn. It really simplifies the tedious parts of coding which makes it easier to solve more complex problems. There really isn't a limit to what you can use python for as it is a very versatile language. I think it is a great beginner language as it was really easy to learn by myself using online resources. <br />
