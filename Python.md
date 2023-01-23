@@ -169,7 +169,7 @@ for words in sentence:
 [Since python follows sequence, decision, and repetition, it follows the structural programming paradigm.](http://facweb.cs.depaul.edu/sjost/it211/documents/structured.htm)
 ### Functional Programming
 Python has partial support for functional programming. To be a functional programming language you have to be able to
-[take a function in as a parameter and return a function to the caller](https://realpython.com/python-functional-programming/#what-is-functional-programming). You can even define anonyomus functions using the lambda keyword!
+[take a function in as a parameter and return a function to the caller](https://realpython.com/python-functional-programming/#what-is-functional-programming). You can even define anonymous functions using the lambda keyword!
 ## Under-the-hood
 Python is an open-source language.
 ### How does it run?
@@ -180,6 +180,6 @@ Short answer, both. The long answer is that the compilation part of the language
 
 
 ## Final Thoughts & References
-Overall I think python is a fantastic language to learn. It really simplifies the tedious parts of coding which makes it easier to solve more complex problems. There really isn't a limit to what you can use python for as it is a very versatile language. I think it is a great beginner language as it was really easy to learn by myself using online resources. <br />
-<br /> The following are references for the coding rules/examples:
+Overall I think python is a fantastic language to learn. It really simplifies the tedious parts of coding which makes it easier to solve more complex problems. There really isn't a limit to what you can use python for as it is a very versatile language. I think it is a great beginner language as it was really easy to learn by myself using online resources. The only 'con' I can think of is that, for a beginner, the lack of rules may be a bit intimidating as there is no baseline to start. I noticed when doing Q1 for our python assignment that I spent way too long on it only because I didn't know where to start. But once you get more familiar with the language, it is definitely a lot more fun than other languages. <br />
+<br /> The following are references for the coding examples:
 [Lists](https://www.programiz.com/python-programming/methods/list/index), [More List information](https://www.w3schools.com/python/python_lists_add.asp) , [Dictionaries](https://www.w3schools.com/python/python_dictionaries.asp)<br />
