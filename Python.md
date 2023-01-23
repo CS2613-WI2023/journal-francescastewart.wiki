@@ -104,11 +104,30 @@ myCar.popitem()
 myCar.clear()
 ```
 ## Supported Paradigms
-Here we discuss how you can use python. The answer is very broad since python is extremely versatile. You can basically use python for anything. There are no restrictions. Just a few examples of real world applications of python are [math, finance, web development, data science, and AI.](https://www.futurelearn.com/info/blog/what-is-python-used-for)
+Python is extremely versatile. You can basically use python for anything. There are no restrictions. Just a few examples of real world applications of python are [math, finance, web development, data science, and AI.](https://www.futurelearn.com/info/blog/what-is-python-used-for)
 ### Object-Oriented Programming in Python
 In python you have the option of using OO but you don't have to use it (unlike Java and C++).
-## Structured Programming
-## Functional Programming
+In python you can
+* Create classes
+* Use classes to create objects
+* Use inheritance to relate classes to each-other
+<br />All classes can be defined by using the keyword class, the name of your class, and a semi colon. You must define the initial state of your class by defining the __init__() method. Variables initialized inside this method are called [instance attributes](https://realpython.com/python3-object-oriented-programming/). Methods defined inside the class are called instance methods. You can make child classes that extend or override information from the parent class (inheritance). The following is an example of how we can use OO in python to create a pet shelter.
+```python3
+class Animal:
+    def __init__(self):
+        self.name = name
+        self.age = age
+        self.arrivalDate = arrivalDate
+
+    def __str__(self):
+        return "{} is {} years old and has been at the shelter since {}".format(self.name, self.age, self.arrivalDate)
+
+class Cat(Animal):
+    def __init__(self):
+        super().__init__(self, )
+### Structured Programming
+
+### Functional Programming
 
 
 ## Under-the-hood
