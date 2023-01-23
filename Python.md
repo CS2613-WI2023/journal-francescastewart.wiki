@@ -107,9 +107,17 @@ myCar.clear()
 Here we discuss how you can use python. The answer is very broad since python is extremely versatile. You can basically use python for anything. There are no restrictions. Just a few examples of real world applications of python are [math, finance, web development, data science, and AI.](https://www.futurelearn.com/info/blog/what-is-python-used-for)
 ### Object-Oriented Programming in Python
 In python you have the option of using OO but you don't have to use it (unlike Java and C++).
+## Structured Programming
+## Functional Programming
 
 
 ## Under-the-hood
+Python is an open-source language.
+### How does it run?
+**Complied or Interpreted?**
+Short answer, both. The long answer is that the compilation part of the language is kept hidden so most people assume python is only interpreted. [Python code is compiled into byte code when we execute our program, then it is converted using a python virtual machine](https://www.geeksforgeeks.org/python-compiled-or-interpreted/). <br />
+### How does it manage?
+[Python manages memory by using a heap that is managed by the interpreter with help of a 'Python Memory Manager' that allocates memory dynamically.](https://docs.python.org/3/c-api/memory.html#:~:text=Memory%20management%20in%20Python%20involves,by%20the%20Python%20memory%20manager.) The user has no control over managing the heap, even if they try to reference structures within it. Python also has a ['garbage collection'](https://rushter.com/blog/python-garbage-collector/).
 
 
 ## Final Thoughts & References
