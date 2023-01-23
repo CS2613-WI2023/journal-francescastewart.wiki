@@ -152,7 +152,7 @@ class Dog(Animal):
 ### Structured Programming
 Python supports structured programming by having if-else statements and loops.
 One cool structure is being able to search or loop through a data structure by using the values, not just the index. 
-``python
+```python
 #Using "in" keyword for selecting values
 x= "b"
 if x in "University":
@@ -164,10 +164,11 @@ else:
 sentence = ["This", "is", "an", "example"]
 for words in sentence:
     print(word)
-``
+```
+[Since python follows sequence, decision, and repetition, it follows the structural programming paradigm.](http://facweb.cs.depaul.edu/sjost/it211/documents/structured.htm)
 ### Functional Programming
-
-
+Python has partial support for functional programming. To be a functional programming language you have to be able to
+[take a function in as a parameter and return a function to the caller](https://realpython.com/python-functional-programming/#what-is-functional-programming). You can even define anonyomus functions using the lambda keyword!
 ## Under-the-hood
 Python is an open-source language.
 ### How does it run?
