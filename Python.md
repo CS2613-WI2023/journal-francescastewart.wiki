@@ -1,6 +1,6 @@
-# Python
+# 🐍 A Summary of Python 🐍 
 
-## Syntax & Semantics
+## Syntax & Semantics 📝 
 [<img width="674" alt="Screen Shot 2023-01-23 at 10 02 21 AM" src="https://user-images.githubusercontent.com/114447265/214059123-3fe2cccb-5a39-4bad-b8e2-9e1b13ee2bdf.png">](https://medium.com/better-ai/10-python-programming-jokes-that-will-make-you-lol-4549c7ae0b17) <br />
 There aren't many "rules" in Python other than the basics. This gives you a lot of 'free range' or 'independance' to do whatever you want with the language. Python is simple and easy to use. When reading it, the syntax is very similar to English. <br />
 The following are some features of python syntax that are unique to the language:
@@ -17,7 +17,7 @@ name = "Fran"
 5. Comments are started with the # symbol
 6. Python can be executed directly in the terminal window.
 
-## Data Structures
+## Data Structures 📦 
 [<img width="500" alt="Screen Shot 2023-01-23 at 9 50 00 AM" src="https://user-images.githubusercontent.com/114447265/214056143-a042870e-e902-456b-9b9d-2f0066c6f576.png">](https://medium.com/better-ai/10-python-programming-jokes-that-will-make-you-lol-4549c7ae0b17)<br />
 My favourite part about python has to be how easy it is to work with data structures. Lists and Dictionaries come with built in functions to add, remove, update, and sort your data. These functionalities save lots of time.
 ### Lists
@@ -104,7 +104,7 @@ myCar.del("model")
 myCar.popitem()
 myCar.clear()
 ```
-## Supported Paradigms
+## Supported Paradigms 🔬 
 Python is extremely versatile. You can basically use python for anything. There are no restrictions. Just a few examples of real world applications of python are [math, finance, web development, data science, and AI.](https://www.futurelearn.com/info/blog/what-is-python-used-for)
 ### Object-Oriented Programming in Python
 In python you have the option of using OO but you don't have to use it (unlike Java and C++).
@@ -170,7 +170,7 @@ for words in sentence:
 ### Functional Programming
 Python has partial support for functional programming. To be a functional programming language you have to be able to
 [take a function in as a parameter and return a function to the caller](https://realpython.com/python-functional-programming/#what-is-functional-programming). You can even define anonymous functions using the lambda keyword!
-## Under-the-hood
+## Under-the-hood 🚗 
 Python is an open-source language.
 ### How does it run?
 **Complied or Interpreted?**
@@ -179,7 +179,7 @@ Short answer, both. The long answer is that the compilation part of the language
 [Python manages memory by using a heap that is managed by the interpreter with help of a 'Python Memory Manager' that allocates memory dynamically.](https://docs.python.org/3/c-api/memory.html#:~:text=Memory%20management%20in%20Python%20involves,by%20the%20Python%20memory%20manager.) The user has no control over managing the heap, even if they try to reference structures within it. Python also has a ['garbage collection'](https://rushter.com/blog/python-garbage-collector/).
 
 
-## Final Thoughts & References
+## Final Thoughts & References 🤔 
 Overall I think python is a fantastic language to learn. It really simplifies the tedious parts of coding which makes it easier to solve more complex problems. There really isn't a limit to what you can use python for as it is a very versatile language. I think it is a great beginner language as it was really easy to learn by myself using online resources. The only 'con' I can think of is that, for a beginner, the lack of rules may be a bit intimidating as there is no baseline to start. I noticed when doing Q1 for our python assignment that I spent way too long on it only because I didn't know where to start. But once you get more familiar with the language, it is definitely a lot more fun than other languages. <br />
 <br /> The following are references for the coding examples:
 [Lists](https://www.programiz.com/python-programming/methods/list/index), [More List information](https://www.w3schools.com/python/python_lists_add.asp) , [Dictionaries](https://www.w3schools.com/python/python_dictionaries.asp)<br />
