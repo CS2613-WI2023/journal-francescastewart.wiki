@@ -1,6 +1,4 @@
 # Python
-[![Screen Shot 2023-01-23 at 4 44 25 PM](https://user-images.githubusercontent.com/114447265/214146060-12eca002-9da5-4a47-8097-d314c753eed3.png)](https://medium.com/daily-python/python-script-to-generate-meme-daily-python-11-e08aee07e940)
-
 
 ## Syntax & Semantics
 [<img width="674" alt="Screen Shot 2023-01-23 at 10 02 21 AM" src="https://user-images.githubusercontent.com/114447265/214059123-3fe2cccb-5a39-4bad-b8e2-9e1b13ee2bdf.png">](https://medium.com/better-ai/10-python-programming-jokes-that-will-make-you-lol-4549c7ae0b17) <br />
