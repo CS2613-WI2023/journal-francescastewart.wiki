@@ -7,17 +7,17 @@ A feature about python that is different than other languages is the fact that y
 My favourite part about python has to be how easy it is to work with data structures. Lists and Dictionaries come with built in functions to add, remove, update, and sort your data. These functionalities save lots of time.
 ### Lists
 You can either initialize a list with values or create an empty list.
-```
+```python
 myList =[]
 mySecondList = ["Hello", "World"]
 ```
 To add an item, use the append() function.
-```
+```python
 myList.append(2)
 mySecondList.append("!")
 ```
 To remove an item, use the remove() function, writing the value of the element you'd like to remove.
-```
+```python
 mySecondList.remove("World")
 ```
 ### Dictionaries
