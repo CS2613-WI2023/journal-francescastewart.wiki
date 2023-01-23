@@ -48,6 +48,15 @@ fruit2 = fruits[-1] #returns orange
 #We can also use the indexing to change values of an element
 fruits[0] = "mango"
 ```
+List Comprehension is another neat feature of python. It is a shorter way to copy the data from one list to another. In the following example, part A does the exact same as part b.
+```python
+#Part A
+for food in fruits
+    if "b" in food
+        bFoods.append(fruit)
+#Part B
+bFoods = [food for food in fruits if "b" in food]
+```
 ### Dictionaries
 Dictionaries store data in pairs. There is a key and a value for each spot in the dictionary. The key is a unique identification (meaning you cannot have duplicate key values)for each element in the dictionary. The values in a dictionary can be any data type. For example, you can have a string, integer, float, or even list as the value to a key in a dictionary! Python recognizes dictionaries as type <class 'dict'> To initialize a dictionary, follow the syntax = {key1 : value1, key2 : value2} Here is an example of dictionary:
 ```python
@@ -103,5 +112,5 @@ In python you have the option of using OO but you don't have to use it (unlike J
 ## Final Thoughts & References
 Overall I think python is a fantastic language to learn. It really simplifies the tedious parts of coding which makes it easier to solve more complex problems. There really isn't a limit to what you can use python for as it is a very versatile language. I think it is a great beginner language as it was really easy to learn by myself using online resources. <br />
 <br /> The following are references for the coding rules/examples:
-[Lists](https://www.programiz.com/python-programming/methods/list/index)<br />
+[Lists](https://www.programiz.com/python-programming/methods/list/index)<br /> , [More Lists](https://www.w3schools.com/python/python_lists_add.asp)
 [Dictionaries](https://www.w3schools.com/python/python_dictionaries.asp)<br />
