@@ -120,11 +120,35 @@ class Animal:
         self.arrivalDate = arrivalDate
 
     def __str__(self):
-        return "{} is {} years old and has been at the shelter since {}".format(self.name, self.age, self.arrivalDate)
+        return "{} is {} years old and has been at the shelter since {}.".format(self.name, self.age, self.arrivalDate)
+
+    def speak():
+        return "hello"
 
 class Cat(Animal):
     def __init__(self):
-        super().__init__(self, )
+        super().__init__(self, name, age, arrivalDate)
+        self.breed = breed
+        self.meow = meow
+
+    def speak(self):
+        return self.meow
+
+    def __str__(self):
+        return super().__str__(self) + "{} is a cat.".format(self.name)
+
+class Dog(Animal):
+    def __init__(self):
+        super().__init__(self, name, age, arrivalDate)
+        self.breed = breed
+        self.bark = bark
+
+    def speak(self):
+        return self.bark
+
+    def __str__(self):
+        return super().__str__(self) + "{} is a dog.".format(self.name)
+```
 ### Structured Programming
 
 ### Functional Programming
