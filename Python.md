@@ -26,5 +26,6 @@ mySecondList.remove("World")
 
 ## Under-the-hood
 
-## References
+## Final Thoughts & References
+Overall I think python is a fantastic language to learn. It really simplifies the tedious parts of coding which makes it easier to solve more complex problems. There really isn't a limit to what you can use python for as it is a very versatile language. I think it is a great beginner language as it was really easy to learn by myself using online resources. <br />
 [Lists](https://www.programiz.com/python-programming/methods/list/index)<br />
