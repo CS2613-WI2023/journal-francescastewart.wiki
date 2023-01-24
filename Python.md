@@ -112,7 +112,7 @@ In python you can
 * Create classes
 * Use classes to create objects
 * Use inheritance to relate classes to each-other
-<br />All classes can be defined by using the keyword class, the name of your class, and a semi colon. You must define the initial state of your class by defining the __init__() method. Variables initialized inside this method are called [instance attributes](https://realpython.com/python3-object-oriented-programming/). Methods defined inside the class are called instance methods. You can make child classes that extend or override information from the parent class (inheritance). The following is an example of how we can use OO in python to create a pet shelter.
+<br />All classes can be defined by using the keyword class, the name of your class, and a semi colon. You must define the initial state of your class by defining the __init__() method. Variables initialized inside this method are called [instance attributes](https://realpython.com/python3-object-oriented-programming/). Methods defined inside the class are called instance methods. You can make child classes that extend or override information from the parent class (inheritance). To initialize the child class, pass the parent class as a parameter. The following is an example of how we can use OO in python to create a pet shelter.
 ```python3
 class Animal:
     def __init__(self):
