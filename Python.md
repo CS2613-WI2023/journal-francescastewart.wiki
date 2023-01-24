@@ -19,7 +19,7 @@ name = "Fran"
 
 ## Data Structures 📦 
 [<img width="500" alt="Screen Shot 2023-01-23 at 9 50 00 AM" src="https://user-images.githubusercontent.com/114447265/214056143-a042870e-e902-456b-9b9d-2f0066c6f576.png">](https://medium.com/better-ai/10-python-programming-jokes-that-will-make-you-lol-4549c7ae0b17)<br />
-My favourite part about python has to be how easy it is to work with data structures. Lists and Dictionaries come with built in functions to add, remove, update, and sort your data. These functionalities save lots of time.
+My favourite part about python has to be how easy it is to work with data structures. Lists and Dictionaries come with built in functions to add, remove, update, and sort your data. These functionalities save lots of time. Python has 4 data structures: Tuples, Lists, Dictionaries, and Sets. I will be discussing Lists & Dictionaries the most as they are the most unique to python.
 ### Lists
 Lists are used to store multiple values in a single variable. Lists can contain duplicate values, are ordered, and are indexed. In python, lists are defined as <class 'list'>
 You can either initialize a list with values or create an empty list. Lists can hold values of any data type and can even hold
