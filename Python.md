@@ -15,7 +15,38 @@ if __name__ == '__main__':
 name = "Fran" 
 ``` 
 5. Comments are started with the # symbol
-6. Python can be executed directly in the terminal window.
+6. Python can be executed directly in the terminal window. <br />
+<br />
+###Strings
+Strings in python can be surrounded by single quotes or double quotes. For example, 'CS2613' and "CS2613" are both strings that hold the same value. [Multiline strings can be added by using 3 quotation marks (double or single).](https://www.w3schools.com/python/python_strings.asp) You can use single quotes as well as double because there is not a char or character data type in python. A character is just a string with one element. Like lists or arrays, you can get the value at any character of a string by using indexing.
+```python
+x = "Welcome to UNB!"
+print(x[0])
+```
+The example above would print "W". You can also use negative indexing with strings, or a enter a range:
+```python
+x = "Welcome to UNB!"
+y = x[-1]
+z = x[11:-1]
+```
+y would be equal to "!" and z would be equal to "UNB!" in the sample above.<br />
+[Strings can be modified using methods.](https://www.w3schools.com/python/python_strings_modify.asp) Here are a list of just a few methods:
+*replace(x,y) ---> replaces instances of the first parameter with the second one
+*split(x) ---> splits the string into a list of sub-strings. If parameter(x in this case) is left empty it will split at any whitespace.
+*upper() and lower() ---> changes the case of the string
+*strip() ---> removes whitespace from beginning & end of string<br />
+*find()
+*index()
+*title()
+Strings can be added or concatenated by using a + symbol. However, you cannot concatenate a string and another data type. You must either cast the other data type as a string with the str() method, use the format method, or separate the string and datatype with a comma
+```python
+roomNumber = 414
+txt1 = "My class is in room " + str(roomNumber)
+txt2 = "My class is in room {}".format(roomNumber)
+txt3 = "My class is in room",roomNumber
+```
+
+
 
 ## Data Structures 📦 
 [<img width="500" alt="Screen Shot 2023-01-23 at 9 50 00 AM" src="https://user-images.githubusercontent.com/114447265/214056143-a042870e-e902-456b-9b9d-2f0066c6f576.png">](https://medium.com/better-ai/10-python-programming-jokes-that-will-make-you-lol-4549c7ae0b17)<br />
@@ -154,7 +185,7 @@ class Dog(Animal):
         return super().__str__(self) + "{} is a dog.".format(self.name)
 ```
 ### Structured Programming
-Python supports structured programming by having if-else statements and loops.
+Python supports structured programming by having conditionals(if-else statements) and loops(both while and for).
 One cool structure is being able to search or loop through a data structure by using the values, not just the index. 
 ```python
 #Using "in" keyword for selecting values
