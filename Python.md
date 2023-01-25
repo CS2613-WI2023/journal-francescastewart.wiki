@@ -5,7 +5,7 @@
 There aren't many "rules" in Python other than the basics. This gives you a lot of 'free range' or 'independance' to do whatever you want with the language. Python is simple and easy to use. When reading it, the syntax is very similar to English. <br />
 ### Rules
 The following are some features of python syntax that are unique to the language:
-1. You don't need to use brackets or semi-colons within a function. 
+1. You don't need to use brackets or semi-colons within a function or method. 
 2. Unlike other languages, indentation matters! Normally indenting is just used to make code more readable, but in python the indentation changes how the code functions. If you indent improperly, you will get errors.
 3. To run a program, you need to include the following somewhere in your code: 
 ```python 
