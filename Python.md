@@ -17,7 +17,6 @@ name = "Fran"
 ``` 
 5. Comments are started with the # symbol
 6. Python can be executed directly in the terminal window. <br />
-<br />
 ### Strings
 Strings in python can be surrounded by single quotes or double quotes. For example, 'CS2613' and "CS2613" are both strings that hold the same value. [Multiline strings can be added by using 3 quotation marks (double or single).](https://www.w3schools.com/python/python_strings.asp) You can use single quotes as well as double because there is not a char or character data type in python. A character is just a string with one element. Like lists or arrays, you can get the value at any character of a string by using indexing.
 ```python
