@@ -3,6 +3,7 @@
 ## Syntax & Semantics 📝 
 [<img width="674" alt="Screen Shot 2023-01-23 at 10 02 21 AM" src="https://user-images.githubusercontent.com/114447265/214059123-3fe2cccb-5a39-4bad-b8e2-9e1b13ee2bdf.png">](https://medium.com/better-ai/10-python-programming-jokes-that-will-make-you-lol-4549c7ae0b17) <br />
 There aren't many "rules" in Python other than the basics. This gives you a lot of 'free range' or 'independance' to do whatever you want with the language. Python is simple and easy to use. When reading it, the syntax is very similar to English. <br />
+### Rules
 The following are some features of python syntax that are unique to the language:
 1. You don't need to use brackets or semi-colons within a function. 
 2. Unlike other languages, indentation matters! Normally indenting is just used to make code more readable, but in python the indentation changes how the code functions. If you indent improperly, you will get errors.
@@ -17,7 +18,7 @@ name = "Fran"
 5. Comments are started with the # symbol
 6. Python can be executed directly in the terminal window. <br />
 <br />
-###Strings
+### Strings
 Strings in python can be surrounded by single quotes or double quotes. For example, 'CS2613' and "CS2613" are both strings that hold the same value. [Multiline strings can be added by using 3 quotation marks (double or single).](https://www.w3schools.com/python/python_strings.asp) You can use single quotes as well as double because there is not a char or character data type in python. A character is just a string with one element. Like lists or arrays, you can get the value at any character of a string by using indexing.
 ```python
 x = "Welcome to UNB!"
@@ -45,7 +46,7 @@ txt1 = "My class is in room " + str(roomNumber)
 txt2 = "My class is in room {}".format(roomNumber)
 txt3 = "My class is in room",roomNumber
 ```
-
+You can also format a number data type into a string by using format. If you wanting to return a floating point number with two decimal places, you just have to use '%.2f'%xxx where xxx is your floating point number.
 
 
 ## Data Structures 📦 
