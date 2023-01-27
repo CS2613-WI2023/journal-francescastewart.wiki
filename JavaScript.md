@@ -1,11 +1,12 @@
-# ☕ Summary of JavaScript ☕ 
+## ☕ Summary of JavaScript ☕ 
+**Why study JavaScript?** Programming on the web is one of the most imporant skills you can have as a developer. There are lots of careers in web development.
 
-# Syntax & Semantics ✍️ 
+## Syntax & Semantics ✍️ 
 
-# Data Structures 🗳️ 
+## Data Structures 🗳️ 
 
-# Supported Paradigms 🔬 
+## Supported Paradigms 🔬 
 
-# Under-the-hood 🚚 
+## Under-the-hood 🚚 
 
-# Final Thoughts & References 🤔 
+## Final Thoughts & References 🤔 
