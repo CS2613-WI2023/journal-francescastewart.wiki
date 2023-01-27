@@ -2,7 +2,7 @@
 ## Journals for CS2613
 [Python](https://github.com/CS2613-WI2023/journal-francescastewart/wiki/Python#python)
 ***
-JavaScript
+[JavaScript](https://github.com/CS2613-WI2023/journal-francescastewart/wiki/JavaScript#summary-of-javascript)
 ***
 Matlab
 ***
