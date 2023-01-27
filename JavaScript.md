@@ -10,3 +10,4 @@
 ## Under-the-hood 🚚 
 
 ## Final Thoughts & References 🤔 
+[intro](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
