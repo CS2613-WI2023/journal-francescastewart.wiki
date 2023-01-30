@@ -4,7 +4,7 @@
 ## Syntax & Semantics ✍️ 
 Javascript has a lot of the same syntax rules as Java:
 * All lines must end in a ";"
-* Methods and classes need to be held inside "{}" brackets
+* Methods and classes need to be held inside "{}" brackets <br />
 But JavaScript also has new rules: <br />
 * variables or _"binding"_ values begin with the "let" keyword
 * console.log() writes output to a terminal or other output device
