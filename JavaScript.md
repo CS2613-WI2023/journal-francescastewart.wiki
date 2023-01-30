@@ -17,8 +17,29 @@ You can initialize an object by writing property:value inside {} brackets.
 ```javascript'
 let student = {firstName:"Fran", lastName:"Stewart", age:19, program:"SWE"}
 ```
-If you are familiar with Python, we can see the similarities of declaring an Object in JavaScript and declaring a Dictionary in Python.
+If you are familiar with Python, we can see the similarities of declaring an Object in JavaScript and declaring a Dictionary in Python.<br />
 
+[A class in JavaScript is a template for a JavaScript Object.](https://www.w3schools.com/js/js_class_intro.asp) A class is **not** an Object. You can create methods in classes, the most common being mutator and accessor methods.
+```javascript
+class Vehicle{
+    //Every class requires a constructor method where you define the class' attributes
+    constructor(numWheels, transmission){
+        this.numWheels = numWheels;
+        this.transmission = transmission;
+     }
+    //You can make other methods within the class
+
+    //Example of accessor method
+    isAutomatic(){
+        return transmission;
+    }
+    
+    //Example of mutator method
+    editWheels(x){
+        this.numWheels = x;
+    }
+}
+```
 ### Strings
  Back tic quotes (``) or template literals can span lines and embed other data types in a string. When you write ${} inside back tic quotes, the value inside will be converted to a string. <br />
 ```javascript
@@ -28,7 +49,10 @@ let sentence = `The product of 9x9 is ${9*9}`;
 ## Data Structures 🗳️ 
 
 ## Supported Paradigms 🔬 
-Asynchronous Programming
+### Asynchronous Programming
+
+### Object- Oriented Programming
+See examples of how to define a class in Syntax and Semantics. You can create inheritance between classes by using the extends keyword.
 
 ## Under-the-hood 🚚 
 
