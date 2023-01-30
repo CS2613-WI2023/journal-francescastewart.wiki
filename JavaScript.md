@@ -10,7 +10,14 @@ Javascript has a lot of the same syntax rules as Java:
 But JavaScript also has new rules: <br />
 * variables or _"binding"_ values begin with the "let" keyword
 * console.log() writes output to a terminal or other output device
-* when creating a class, you must include the constructor() method.
+* when creating a class, you must include the constructor() method. <br />
+
+Most data types in JavaScript are objects (other than primitive data types like integer and float numbers). An object is a collection of values. 
+You can initialize an object by writing property:value inside {} brackets.
+```javascript'
+let student = {firstName:"Fran", lastName:"Stewart", age:19, program:"SWE"}
+```
+If you are familiar with Python, we can see the similarities of declaring an Object in JavaScript and declaring a Dictionary in Python.
 
 ### Strings
  Back tic quotes (``) or template literals can span lines and embed other data types in a string. When you write ${} inside back tic quotes, the value inside will be converted to a string. <br />
