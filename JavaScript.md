@@ -58,7 +58,7 @@ let sentence = `The product of 9x9 is ${9*9}`;
 
 ## Supported Paradigms 🔬 
 ### Asynchronous Programming
-JavaScript has an async/await keywords to use in functions. [These functions work with values called promises. A promise is a placeholder for a value that has not been determined yet at the time the promise is created.](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) <br />
+JavaScript has an async/await keywords to use in functions. These functions work with values called promises. [A promise is a placeholder for a value that has not been determined yet at the time the promise is created.](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) A promise has 3 states: __pending__(the initial state), __fulfilled__(if the operation was successful), and __rejected__(if the operation failed). <br />
 
 ### Object- Oriented Programming
 See examples of how to define a class in Syntax and Semantics. You can create inheritance between classes by using the extends keyword.
