@@ -59,6 +59,20 @@ let sentence = `The product of 9x9 is ${9*9}`;
 ## Supported Paradigms 🔬 
 ### Asynchronous Programming
 JavaScript has an async/await keywords to use in functions. These functions work with values called promises. [A promise is a placeholder for a value that has not been determined yet at the time the promise is created.](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) A promise has 3 states: _pending_(the initial state), _fulfilled_(if the operation was successful), and _rejected_(if the operation failed). <br />
+Await and Async work hand in hand. You cannot use the await keyword unless it's in an async-function. Here is a simple example:
+```javascript
+async function example(){
+    let promise = new Promise((resolve, reject) => {
+    setTimeout(() => resolve("done!"), 1000)
+  });
+
+  let result = await promise; // wait until the promise resolves (*)
+
+  alert(result); // "done!"
+}
+example();
+```
+
 
 ### Object- Oriented Programming
 See examples of how to define a class in Syntax and Semantics. You can create inheritance between classes by using the extends keyword.
@@ -69,3 +83,4 @@ See examples of how to define a class in Syntax and Semantics. You can create in
 [![Screen Shot 2023-01-30 at 8 10 25 PM](https://user-images.githubusercontent.com/114447265/215625358-a1889572-0f96-48a7-9b38-d433ab41afd4.png))](https://dev.to/flatlogic/top-40-javascript-memes-we-love-programming-humor-d-52pn)
 
 [intro](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+[Async/Await programming example](https://javascript.info/async-await)
