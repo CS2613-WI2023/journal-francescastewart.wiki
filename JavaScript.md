@@ -72,6 +72,7 @@ async function example(){
 }
 example();
 ```
+You can also make async-methods in classes.
 
 
 ### Object- Oriented Programming
