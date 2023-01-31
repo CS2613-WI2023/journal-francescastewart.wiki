@@ -1,5 +1,6 @@
 # ☕ Summary of JavaScript ☕ 
-**Why study JavaScript?** Programming on the web is one of the most important skills you can have as a developer. There are lots of careers in web development.
+**Why study JavaScript?** Programming on the web is one of the most important skills you can have as a developer. There are lots of careers in web development.<br />
+[![Screen Shot 2023-01-30 at 7 58 44 PM](https://user-images.githubusercontent.com/114447265/215623963-23481be6-9703-4d5a-861f-e67f133a1549.png)](https://javascript.plainenglish.io/10-javascript-memes-to-lighten-up-your-day-a0372e01ab23)
 
 ## Syntax & Semantics ✍️ 
 Javascript has a lot of the same syntax rules as Java:
@@ -11,6 +12,9 @@ But JavaScript also has new rules: <br />
 * variables or _"binding"_ values begin with the "let" keyword
 * console.log() writes output to a terminal or other output device
 * when creating a class, you must include the constructor() method. <br />
+
+### Classes and Objects
+
 
 Most data types in JavaScript are objects (other than primitive data types like integer and float numbers). An object is a collection of values. 
 You can initialize an object by writing property:value inside {} brackets.
@@ -40,6 +44,10 @@ class Vehicle{
     }
 }
 ```
+### Booleans
+[![Screen Shot 2023-01-30 at 8 01 10 PM](https://user-images.githubusercontent.com/114447265/215624311-51828c70-d41b-4c17-ab83-4358c074892b.png)](https://javascript.plainenglish.io/10-javascript-memes-to-lighten-up-your-day-a0372e01ab23)
+
+
 ### Strings
  Back tic quotes (``) or template literals can span lines and embed other data types in a string. When you write ${} inside back tic quotes, the value inside will be converted to a string. <br />
 ```javascript
@@ -57,4 +65,6 @@ See examples of how to define a class in Syntax and Semantics. You can create in
 ## Under-the-hood 🚚 
 
 ## Final Thoughts & References 🤔 
+[![Screen Shot 2023-01-30 at 8 10 25 PM](https://user-images.githubusercontent.com/114447265/215625358-a1889572-0f96-48a7-9b38-d433ab41afd4.png))](https://dev.to/flatlogic/top-40-javascript-memes-we-love-programming-humor-d-52pn)
+
 [intro](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
