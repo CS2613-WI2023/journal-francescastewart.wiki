@@ -63,7 +63,14 @@ There are multiple ways to pause execution in JavaScript. You can use setTimeout
 The setTimeout() function delays the code you wrote and adds it to execute later as the rest of your program continues. Here is a sample of me using the setTimeout function in my JS assignment for Q2:
 ```javascript
 function delay(time){
-    return new Promise(resolve => setTimeout(resolve,time));
+    return new Promise(resolve => setTimeout(resolve, time));
+}
+
+async function haircut(name, duration){
+    console.log(`Starting to cut ${name}'s hair!`);
+    await delay(duration);
+    console.log(`${name} has received a brand-new haircut!`);
+    return 1;
 }
 ```
 Only the code in the delay() function that I created is paused, the rest of my program will continue to run. <br />
