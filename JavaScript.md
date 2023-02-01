@@ -89,7 +89,7 @@ async function example(){
 }
 example();
 ```
-You can also make async-methods in classes.
+You can also make async-methods in classes. Async functions will always return a Promise.
 
 
 ### Object- Oriented Programming
