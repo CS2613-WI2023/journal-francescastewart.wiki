@@ -58,7 +58,15 @@ let sentence = `The product of 9x9 is ${9*9}`;
 
 ## Supported Paradigms 🔬 
 ### Asynchronous Programming
-There are multiple ways to pause execution in JavaScript. You can use setTimeout, async/await, and the sleep-promise package. I will be focusing on async/await. <br/>
+There are multiple ways to pause execution in JavaScript. You can use setTimeout, async/await, and the sleep-promise package. I will be focusing on async/await & setTimeout functions. <br/>
+
+The setTimeout() function delays the code you wrote and adds it to execute later as the rest of your program continues. Here is a sample of me using the setTimeout function in my JS assignment for Q2:
+```javascript
+function delay(time){
+    return new Promise(resolve => setTimeout(resolve,time));
+}
+```
+Only the code in the delay() function that I created is paused, the rest of my program will continue to run. <br />
 
 JavaScript has an async/await keywords to use in functions. These functions work with values called promises. [A promise is a placeholder for a value that has not been determined yet at the time the promise is created.](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) A promise has 3 states: _pending_(the initial state), _fulfilled_(if the operation was successful), and _rejected_(if the operation failed). <br />
 Await and Async work hand in hand. You cannot use the await keyword unless it's in an async-function. Here is a simple example:
