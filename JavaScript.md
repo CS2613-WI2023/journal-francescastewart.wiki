@@ -55,7 +55,7 @@ let sentence = `The product of 9x9 is ${9*9}`;
 ```
 There are lots of methods that can be applied to Strings. Here are some examples: <br />
 * You can use the **typeof()** operator for the program to return the datatype of the item being called
-* The substring() method can be used to take a substring of the original string
+* The **substring()** method can be used to take a substring of the original string
 * To get the character at an index of a String, you can use the **charAt()** method
 ## Data Structures 🗳️ 
 JavaScript supports ___
