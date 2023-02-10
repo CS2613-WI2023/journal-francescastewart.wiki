@@ -44,6 +44,26 @@ class Vehicle{
     }
 }
 ```
+### File I/O
+Node JS provides a module called fs for file handling. [Here are the methods from fs:](https://geekflare.com/handling-files-in-javascript/)
+* **fs.open()** this takes two parameters, the file path and mode (like reading or writing). If you are in read mode and the file path entered doesn't exist an error will pop up.
+* **fs.appendFile()** adds content to end of the file.
+* **fs.writeFile()** used to write content to a file.
+* **fs.readFile()** used to read whats inside a file.<br />
+In my assignment I use the **fs.readFileSync()** method. This method reads all the content synchronously. After it read the content I stored it in a String variable using the toString() method.
+```javascript
+//Sample code from my JS assignment Q3
+function convert(language, abberviated) {
+    const fs = require('fs');
+    let convertedLanguage = "";
+    let file = fs.readFileSync('/Users/franniestewart/Desktop/CS2613/As2Q3/javascript-assignment-q3-francescastewart/LanguageOptions.txt').toString();  
+    let lines = file.split("\n");
+    for (let i = 0; i < lines.length; i++){
+        //In here I converted the abbreviation to the full word and vise-versa.
+    }
+    return convertedLanguage;
+}
+```
 ### Booleans
 [![Screen Shot 2023-01-30 at 8 01 10 PM](https://user-images.githubusercontent.com/114447265/215624311-51828c70-d41b-4c17-ab83-4358c074892b.png)](https://javascript.plainenglish.io/10-javascript-memes-to-lighten-up-your-day-a0372e01ab23)<br />
 [One unique thing about JavaScript is the equals comparison.](https://www.scaler.com/topics/javascript/difference-between-double-equals-and-triple-equals-in-javascript/) There are two equals expressions, == and ===. The first expression is called loose equality (==). Loose equality does a conversion of the datatype before the comparison. For example, this means 0==false in JavaScript. The second expression is called strict equality (===). Strict equality does not do a type conversion, so it compares the datatypes and the values of the operands.
