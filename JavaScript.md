@@ -77,9 +77,29 @@ There are lots of methods that can be applied to Strings. Here are some examples
 * The **substring()** method can be used to take a substring of the original string
 * To get the character at an index of a String, you can use the **charAt()** method
 ## Data Structures 🗳️ 
-JavaScript supports ___
+In JavaScript you can make Stacks, Queues, Hashmaps, Linked Lists, etc. However the only pre-defined data structures in JavaScript are Arrays, Maps, and Sets.
 ### Arrays
-Arrays in JavaScript are similar to Java. There are no methods to add/remove/modify elements. To preform these actions you need to traverse the array using loops.
+Arrays in JavaScript are similar to Java. There are no methods to add/remove/modify elements. To preform these actions you need to traverse the array using loops. 
+```javascript
+//Initalizing an array example
+let arrayExample = [3, 6, 9];
+//An example on how to add an element to an array
+arrayExample[arrayExample.length]= 12;
+```
+To remove an element from an array, you would have to create a loop and copy all elements except the unwanted one to a new array.
+### Sets
+A set is a collection of unique values(a value can only be in the set once). To create a set, you pass an array to the set constructor.
+```javascript
+let setExample = new Set([1, 2, 3]);
+```
+Sets have built in methods add() and delete() to edit the set.
+### Maps
+Maps hold a key and a value.
+```javascript
+//An example on how to initialize a map
+let mapExample = new Map([["a", 2], ["b", 4], ["c", 6]]);
+```
+You can add or edit elements in a map using the set() method. To remove elements, use the delete() method. Maps have other built in functions like has(), size, get(), and forEach().
 ## Supported Paradigms 🔬 
 ### Asynchronous Programming
 There are multiple ways to pause execution in JavaScript. You can use setTimeout, async/await, and the sleep-promise package. I will be focusing on async/await & setTimeout functions. <br/>
@@ -151,6 +171,6 @@ Overall I enjoyed coding with JavaScript. It was very fun and intuitive. I will 
 ### References
 [intro](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)<br />
 [Async/Await programming example](https://javascript.info/async-await)<br />
-[Under the hood aspects](https://www.javatpoint.com/javascript-vs-nodejs#:~:text=It%20is%20an%20interpreted%20scripting,side%20and%20server%2Dside%20development.)<br / >
+[Under the hood aspects](https://www.javatpoint.com/javascript-vs-nodejs#:~:text=It%20is%20an%20interpreted%20scripting,side%20and%20server%2Dside%20development.)<br />
 [Node JS Tutorial](https://www.w3schools.com/nodejs/)
 [JavaScript Tutorial](https://www.w3schools.com/js/default.asp)
