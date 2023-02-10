@@ -141,6 +141,9 @@ class Apple extends Fruit{
 ```
 Notice in this example that you can use the super() method to call methods from the parent class, and can overwrite methods in the parent class.
 ## Under-the-hood 🚚 
+Javascript is an interpreted scripting language. Node JS dynamically allocates memory for programs when it is requested, and frees that memory once it is no longer needed. You are able to inspect memory usage by using the memoryUsage().heapUsed methods. [Here is an example:](https://www.valentinog.com/blog/node-usage/)
+[![Screen Shot 2023-02-10 at 12 34 32 PM](https://user-images.githubusercontent.com/114447265/218145514-e7deefbf-66cc-44d7-8393-a9d3a93a0ec3.png)](https://www.valentinog.com/blog/node-usage/)
+
 
 ## Final Thoughts & References 🤔 
 [![Screen Shot 2023-01-30 at 8 10 25 PM](https://user-images.githubusercontent.com/114447265/215625358-a1889572-0f96-48a7-9b38-d433ab41afd4.png))](https://dev.to/flatlogic/top-40-javascript-memes-we-love-programming-humor-d-52pn)
