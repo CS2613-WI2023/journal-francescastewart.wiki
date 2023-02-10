@@ -117,8 +117,29 @@ You can also make async-methods in classes. Async functions will always return a
 
 
 ### Object- Oriented Programming
-See examples of how to define a class in Syntax and Semantics. You can create inheritance between classes by using the extends keyword.
+See examples of how to define a class in Syntax and Semantics. You can create inheritance between classes by using the extends keyword. Here is an example between a fruit and apple object.
+```javascript
+class Fruit{
+    constructor(color){
+        this.color = color;
+    }
+    toString(){
+        return(`This is a ${this.color} fruit`);
+    }
+}
 
+class Apple extends Fruit{
+    constructor(variety, size, color){
+        super(color);
+        this.variety = variety;
+        this.size = size;
+    }
+    toString(){
+        return(`${super.toSting()} it is a ${this.variety} apple and is ${this.size} in size.`);
+    }
+}
+```
+Notice in this example that you can use the super() method to call methods from the parent class, and can overwrite methods in the parent class.
 ## Under-the-hood 🚚 
 
 ## Final Thoughts & References 🤔 
