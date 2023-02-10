@@ -1,5 +1,5 @@
 # ☕ Summary of JavaScript ☕ 
-**Why study JavaScript?** Programming on the web is one of the most important skills you can have as a developer. There are lots of careers in web development.<br />
+**Why study JavaScript?** Programming on the web is one of the most important skills you can have as a developer. There are lots of careers in web development. You can use JavaScript for front-end or back-end programming as it is so versatile.  <br />
 [![Screen Shot 2023-01-30 at 7 58 44 PM](https://user-images.githubusercontent.com/114447265/215623963-23481be6-9703-4d5a-861f-e67f133a1549.png)](https://javascript.plainenglish.io/10-javascript-memes-to-lighten-up-your-day-a0372e01ab23)
 
 ## Syntax & Semantics ✍️ 
@@ -166,7 +166,7 @@ Javascript is an interpreted scripting language. Node JS dynamically allocates m
 
 
 ## Final Thoughts & References 🤔 
-Overall I enjoyed coding with JavaScript. It was very fun and intuitive. I will say that even though implementing the asynchronous aspect was fairly easy once I looked at a few examples, it was a bit hard to understand the theory of promises. Because of that I don't think JavaScript would be the best language for a beginner. So far in this class I do think I enjoyed Python more than JavaScript. I am definitely interested in learning more about JavaScript and will continue to practice this language in my free time.
+Overall I enjoyed coding with JavaScript. It was very fun and intuitive. I will say that even though implementing the asynchronous aspect was fairly easy once I looked at a few examples, it was a bit hard to understand the theory of promises. So far in this class I do think I enjoyed Python more than JavaScript. I am definitely interested in learning more about JavaScript and will continue to practice this language in my free time.
 [![Screen Shot 2023-01-30 at 8 10 25 PM](https://user-images.githubusercontent.com/114447265/215625358-a1889572-0f96-48a7-9b38-d433ab41afd4.png))](https://dev.to/flatlogic/top-40-javascript-memes-we-love-programming-humor-d-52pn)
 ### References
 [intro](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)<br />
