@@ -146,7 +146,11 @@ Javascript is an interpreted scripting language. Node JS dynamically allocates m
 
 
 ## Final Thoughts & References 🤔 
+Overall I enjoyed coding with JavaScript. It was very fun and intuitive. I will say that even though implementing the asynchronous aspect was fairly easy once I looked at a few examples, it was a bit hard to understand the theory of promises. Because of that I don't think JavaScript would be the best language for a beginner. So far in this class I do think I enjoyed Python more than JavaScript. I am definitely interested in learning more about JavaScript and will continue to practice this language in my free time.
 [![Screen Shot 2023-01-30 at 8 10 25 PM](https://user-images.githubusercontent.com/114447265/215625358-a1889572-0f96-48a7-9b38-d433ab41afd4.png))](https://dev.to/flatlogic/top-40-javascript-memes-we-love-programming-humor-d-52pn)
-
-[intro](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
-[Async/Await programming example](https://javascript.info/async-await)
+### References
+[intro](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)<br />
+[Async/Await programming example](https://javascript.info/async-await)<br />
+[Under the hood aspects](https://www.javatpoint.com/javascript-vs-nodejs#:~:text=It%20is%20an%20interpreted%20scripting,side%20and%20server%2Dside%20development.)<br / >
+[Node JS Tutorial](https://www.w3schools.com/nodejs/)
+[JavaScript Tutorial](https://www.w3schools.com/js/default.asp)
