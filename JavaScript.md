@@ -45,9 +45,8 @@ class Vehicle{
 }
 ```
 ### Booleans
-[![Screen Shot 2023-01-30 at 8 01 10 PM](https://user-images.githubusercontent.com/114447265/215624311-51828c70-d41b-4c17-ab83-4358c074892b.png)](https://javascript.plainenglish.io/10-javascript-memes-to-lighten-up-your-day-a0372e01ab23)
-
-
+[![Screen Shot 2023-01-30 at 8 01 10 PM](https://user-images.githubusercontent.com/114447265/215624311-51828c70-d41b-4c17-ab83-4358c074892b.png)](https://javascript.plainenglish.io/10-javascript-memes-to-lighten-up-your-day-a0372e01ab23)<br />
+[One unique thing about JavaScript is the equals comparison.](https://www.scaler.com/topics/javascript/difference-between-double-equals-and-triple-equals-in-javascript/) There are two equals expressions, == and ===. The first expression is called loose equality (==). Loose equality does a conversion of the datatype before the comparison. For example, this means 0==false in JavaScript. The second expression is called strict equality (===). Strict equality does not do a type conversion, so it compares the datatypes and the values of the operands.
 ### Strings
  Back tic quotes (``) or template literals can span lines and embed other data types in a string. When you write ${} inside back tic quotes, the value inside will be converted to a string. <br />
 ```javascript
