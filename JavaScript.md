@@ -134,7 +134,31 @@ async function example(){
 example();
 ```
 You can also make async-methods in classes. Async functions will always return a Promise.
-
+### Structured Programming
+JavaScript supports structured programming by having conditional and iterative statements.<br />
+If statements are contained in brackets and the following characters are used for comparison: 
+* &&
+* ||
+* ==
+* ===
+* !=
+* greater than, greater than or equal to
+* less than, less than or equal to <br />
+Like Python, with JavaScript's loops you can either iterate by index or a key value in an array or object. <br />
+Here is an example of a comparison operation and a for loop from my JS assignment:
+```javascript
+function commonWords(original, translated){
+    let incommon = false;
+    for (let i=0; i<original.length; i++){
+        for (let j=0; j<translated.length; j++){
+            if (translated[j]==original[i]){
+                incommon = true;
+            }
+        }
+    }
+    return incommon;
+}
+```
 
 ### Object- Oriented Programming
 See examples of how to define a class in Syntax and Semantics. You can create inheritance between classes by using the extends keyword. Here is an example between a fruit and apple object.
@@ -160,6 +184,10 @@ class Apple extends Fruit{
 }
 ```
 Notice in this example that you can use the super() method to call methods from the parent class, and can overwrite methods in the parent class.
+
+### Functional Programming
+To be a functional language you have to be able to take a function as a parameter and return a function to a caller. JavaScript supports this therefore one of its paradigms is functional programming.
+
 ## Under-the-hood 🚚 
 Javascript is an interpreted scripting language. Node JS dynamically allocates memory for programs when it is requested, and frees that memory once it is no longer needed. You are able to inspect memory usage by using the memoryUsage().heapUsed methods. [Here is an example:](https://www.valentinog.com/blog/node-usage/)
 [![Screen Shot 2023-02-10 at 12 34 32 PM](https://user-images.githubusercontent.com/114447265/218145514-e7deefbf-66cc-44d7-8393-a9d3a93a0ec3.png)](https://www.valentinog.com/blog/node-usage/)
