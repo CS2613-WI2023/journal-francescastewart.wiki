@@ -4,6 +4,6 @@
 ***
 [JavaScript](https://github.com/CS2613-WI2023/journal-francescastewart/wiki/JavaScript#summary-of-javascript)
 ***
-Matlab
-***
 Racket
+***
+Matlab
