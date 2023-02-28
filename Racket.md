@@ -1,8 +1,6 @@
 # 🏸 Summary of Racket 🏸 
 [Racket is a modern version of Lisp and Scheme. It is used for scripting, CS education, and general-purpose programming.](https://exercism.org/tracks/racket) Racket is mostly known for its macro system which extends the syntax of Racket, and enabled the user to create embedded and domain-specific languages. <br />
 [![Screen Shot 2023-02-27 at 8 14 18 PM](https://user-images.githubusercontent.com/114447265/221720770-32c4bb25-60a8-47d2-806c-c0e4a7e119c0.png)](https://m.facebook.com/newubcconfessions/photos/8193when-youre-a-first-year-cpsc-student-and-people-ask-you-what-languages-youre/1720823007935985/)
-
-
 ## Syntax and Semantics 🖌️ 
 [![Screen Shot 2023-02-27 at 8 28 01 PM](https://user-images.githubusercontent.com/114447265/221720692-fd66f19c-eba5-42dd-b027-1de3341b60c9.png)](https://www.reddit.com/r/ProgrammerHumor/comments/9ocqiw/lisp_is_ugly_and_confusing/)
 ### Lambda
@@ -21,8 +19,7 @@ Since Racket is a functional language, equality is called in a format different 
 (eq? 'Fran 'Ally) => #f
 (eq? 3 3) ; => #t
 (eq? 3 3.0) ; => #f watch out!
-```
-
+``
 ### Flow
 **BOOLEANS**<br />
 #t is true and #f is false. <br/>
@@ -105,7 +102,7 @@ Here is a sample of these functions/data structures being used in my assignment
 * Functional Reactive Programming
 * Language Oriented Programming <br/>
 ### Functional Programming
-[Functional programming is a paradigm where you model everything as a result of a function that avoids changing state and mutating data.](https://www.freecodecamp.org/news/functional-reactive-programming-frp-imperative-vs-declarative-vs-reactive-style-84878272c77f/) [Racket treats functions, variables and numbers in a way very similar to math, which makes comprehending program behavior easier for students with little to no programming background.](https://bootstrapworld.org/blog/software/FunctionalLanguages.shtml#:~:text=Racket%20is%20what%20is%20called,little%20to%20no%20programming%20background.)
+[A paradigm known as "functional programming" avoids modifying state and mutating data by modelling everything as the outcome of a function.](https://www.freecodecamp.org/news/functional-reactive-programming-frp-imperative-vs-declarative-vs-reactive-style-84878272c77f/) [For students with little to no programming experience, Racket treats functions, variables, and numbers in a fashion that is extremely comparable to math, which makes understanding program behaviour easier.](https://bootstrapworld.org/blog/software/FunctionalLanguages.shtml#:~:text=Racket%20is%20what%20is%20called,little%20to%20no%20programming%20background.)
 ### Object Orientation
 Racket supports OO programming, however it is rarely used as it counter-acts the functional programming of Racket. Functions get tucked away inside data structures. Since Racket relies heavily on functional programming, OO is not often practiced.
 ### Functional Reactive Programming
