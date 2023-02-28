@@ -1,5 +1,5 @@
 # 🏸 Summary of Racket 🏸 
-[Racket is a modern version of Lisp and Scheme. It is used for scripting, CS education, and general-purpose programming.](https://exercism.org/tracks/racket) Racket is mostly known for its macro system which extends the syntax of Racket, and enabled the user to create embedded and domain-specific languages. <br />
+[Racket is a modern version of Lisp and Scheme. It is used for scripting, CS education, and general-purpose programming.](https://exercism.org/tracks/racket) Racket is mostly known for its macro system which extends the syntax of Racket, and enables the user to create embedded and domain-specific languages. <br />
 [![Screen Shot 2023-02-27 at 8 14 18 PM](https://user-images.githubusercontent.com/114447265/221720770-32c4bb25-60a8-47d2-806c-c0e4a7e119c0.png)](https://m.facebook.com/newubcconfessions/photos/8193when-youre-a-first-year-cpsc-student-and-people-ask-you-what-languages-youre/1720823007935985/)
 ## Syntax and Semantics 🖌️ 
 [![Screen Shot 2023-02-27 at 8 28 01 PM](https://user-images.githubusercontent.com/114447265/221720692-fd66f19c-eba5-42dd-b027-1de3341b60c9.png)](https://www.reddit.com/r/ProgrammerHumor/comments/9ocqiw/lisp_is_ugly_and_confusing/)
