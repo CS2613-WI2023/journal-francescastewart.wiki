@@ -13,8 +13,10 @@ Since Racket is a functional language, equality is called in a format different 
 (< 1 2) ; => #t
 (> 1 2) ; => #f
 
-;eq? does a pointer comparison. There is also eqv? which supports the comparison of number and character data types,
-;and equal? which supports comparisons for data structures(Strings, lists, pairs, vectors, etc).
+;eq? does a pointer comparison. There is also eqv? which supports the comparison 
+;of number and character data types,
+;and equal? which supports comparisons for
+;data structures(Strings, lists, pairs, vectors, etc).
 (eq? 'yes 'yes); => #t
 (eq? 'Fran 'Ally) => #f
 (eq? 3 3) ; => #t
@@ -25,7 +27,9 @@ Since Racket is a functional language, equality is called in a format different 
 #t is true and #f is false. <br/>
 
 **CONDITIONALS** <br />
-If statements only execute one argument if true and one if false. In conditionals, if #f is not returned it goes through the true argument. Cond has a series of boolean evaluations to select a result.
+;If statements only execute one argument if true and one if false. In conditionals, 
+;if #f is not returned it goes through the true argument. 
+;Cond has a series of boolean evaluations to select a result.
 ```racket
 (if #t
   This is true
