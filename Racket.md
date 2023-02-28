@@ -127,4 +127,4 @@ The Racket BC Runtime system is implemented in C. Racket is compiled and has its
 Racket is not popular for commercial software development, so it is not essential for a career in coding. Since there are many other languages that are more simple and practical, I don't see myself researching Racket any further. The assignments were fun because it wasn't syntax I was used to, which made for an interesting challenge. There was much more problem solving/trial and error compared to other blocks in this class. Overall, Racket has been a big racket (pun intended). <br />
 
 **References**<br />
-[Coding examples]((https://learnxinyminutes.com/docs/racket/))
+[Coding examples](https://learnxinyminutes.com/docs/racket/)
