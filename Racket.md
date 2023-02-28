@@ -4,7 +4,8 @@
 
 ## Syntax and Semantics 🖌️ 
 [![Screen Shot 2023-02-27 at 8 28 01 PM](https://user-images.githubusercontent.com/114447265/221720692-fd66f19c-eba5-42dd-b027-1de3341b60c9.png)](https://www.reddit.com/r/ProgrammerHumor/comments/9ocqiw/lisp_is_ugly_and_confusing/)
-
+### Iteration
+One thing that frustrated me the most with Racket was that making my own recursion method was easier than attempting to use the built in iteration methods. The for loop only supports iteration over sequences.
 
 ## Data Structures 🗃️  
 The following table shows the data structures racket offers. Each have their own purpose, and one maybe better than another in certain circumstances.
@@ -32,10 +33,24 @@ Lists are a linked-list data structure, made of pairs and end with null. You can
 (first x); => 3
 (rest x); => '(6 9)
 
+;Adding items to a list
 (cons 1 x); => (1 3 6 9)
-
+(append '(2 3) '(9 10)); => '(2 3 9 10)
 ```
+Lists also have lots of predefined functions
+ * map
+ * filter
+ * count
+ * take
+ * drop
+ * member _Used to check if an item is in a list, returns either #f or the list from the element found to the end._
+ * foldl _similar to map, returns the values in a way determined by the procedure called._
+ * foldr
+
 ## Programming Paradigms 💻 
+### Functional Programming
+### Object Orientation
+Racket supports OO programming, however it is rarely used as it counter-acts the functional programming of Racket. Functions get tucked away inside data structures. Since Racket relies heavily on functional programming, OO is not often practiced.
 ## Under-the-hood 🚚 
 ## Final Thoughts and References 💭 
 Racket is not popular for commercial software development, so it is not essential for a career in coding. Since there are many other languages that are more simple and practical, I don't see the point of researching Racket any further.
