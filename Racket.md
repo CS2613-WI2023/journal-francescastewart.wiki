@@ -103,6 +103,6 @@ Here is a sample of these functions/data structures being used in my assignment
 Racket supports OO programming, however it is rarely used as it counter-acts the functional programming of Racket. Functions get tucked away inside data structures. Since Racket relies heavily on functional programming, OO is not often practiced.
 ## Under-the-hood 🚚 
 ## Final Thoughts and References 💭 
-Racket is not popular for commercial software development, so it is not essential for a career in coding. Since there are many other languages that are more simple and practical, I don't see the point of researching Racket any further. <br />
+Racket is not popular for commercial software development, so it is not essential for a career in coding. Since there are many other languages that are more simple and practical, I don't see myself researching Racket any further. The assignments were fun because it wasn't syntax I was used to, which made for an interesting challenge. There was much more problem solving/trial and error compared to other blocks in this class. <br />
 References<br />
 [Coding examples]((https://learnxinyminutes.com/docs/racket/))
