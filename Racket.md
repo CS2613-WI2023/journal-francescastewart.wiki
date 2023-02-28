@@ -4,9 +4,47 @@
 
 ## Syntax and Semantics 🖌️ 
 [![Screen Shot 2023-02-27 at 8 28 01 PM](https://user-images.githubusercontent.com/114447265/221720692-fd66f19c-eba5-42dd-b027-1de3341b60c9.png)](https://www.reddit.com/r/ProgrammerHumor/comments/9ocqiw/lisp_is_ugly_and_confusing/)
-### Iteration
-One thing that frustrated me the most with Racket was that making my own recursion method was easier than attempting to use the built in iteration methods. The for loop only supports iteration over sequences.
+### Lambda
+You can use lambda to create anonymous functions. You can also assign a function to a variable name.
+### Equality
+Since Racket is a functional language, equality is called in a format different to other languages. For example:
+```Racket
+;For numbers use =
+(= 3 3.0) ;=> #t
+(< 1 2) ; => #t
+(> 1 2) ; => #f
 
+;eq? does a pointer comparison. There is also eqv? which supports the comparison of number and character data types,
+;and equal? which supports comparisons for data structures(Strings, lists, pairs, vectors, etc).
+(eq? 'yes 'yes); => #t
+(eq? 'Fran 'Ally) => #f
+(eq? 3 3) ; => #t
+(eq? 3 3.0) ; => #f watch out!
+```
+
+### Flow
+**BOOLEANS**<br />
+#t is true and #f is false. <br/>
+
+**CONDITIONALS** <br />
+If statements only execute one argument if true and one if false. In conditionals, if #f is not returned it goes through the true argument. Cond has a series of boolean evaluations to select a result.
+```racket
+(if #t
+  This is true
+  This is false)
+
+(cond [(> 2 2) (error "wrong")]
+      [(< 2 2) (error "also wrong")]
+      [else 'ok]) 
+```
+**ITERATION** <br/>
+One thing that frustrated me the most with Racket was that making my own recursion method was easier than attempting to use the built in iteration methods. While loops can be made by using tail recursion, and there are predefined for loops. For-loops only supports iteration over sequences. Here is an example of a recursion "loop" I did in my assignment.
+```racket
+(define (looplist i n)
+     (cond [(> i n)'()]
+     [else (cons i (looplist (+ i 1) n))]
+     ))
+```
 ## Data Structures 🗃️  
 The following table shows the data structures racket offers. Each have their own purpose, and one maybe better than another in certain circumstances.
 [![Screen Shot 2023-02-27 at 8 34 49 PM](https://user-images.githubusercontent.com/114447265/221721504-8903fd3c-9225-4fe9-ba9b-b31821a2a150.png)](https://beautifulracket.com/explainer/data-structures.html)<br />
@@ -65,4 +103,6 @@ Here is a sample of these functions/data structures being used in my assignment
 Racket supports OO programming, however it is rarely used as it counter-acts the functional programming of Racket. Functions get tucked away inside data structures. Since Racket relies heavily on functional programming, OO is not often practiced.
 ## Under-the-hood 🚚 
 ## Final Thoughts and References 💭 
-Racket is not popular for commercial software development, so it is not essential for a career in coding. Since there are many other languages that are more simple and practical, I don't see the point of researching Racket any further.
+Racket is not popular for commercial software development, so it is not essential for a career in coding. Since there are many other languages that are more simple and practical, I don't see the point of researching Racket any further. <br />
+References<br />
+[Coding examples]((https://learnxinyminutes.com/docs/racket/))
