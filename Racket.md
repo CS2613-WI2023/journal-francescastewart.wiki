@@ -1,5 +1,5 @@
 # 🏸 Summary of Racket 🏸 
-Racket is mostly known for its macro system which extends the syntax of Racket, and enabled the user to create embedded and domain-specific languages.
+Racket is mostly known for its macro system which extends the syntax of Racket, and enabled the user to create embedded and domain-specific languages. <br />
 [![Screen Shot 2023-02-27 at 8 14 18 PM](https://user-images.githubusercontent.com/114447265/221720770-32c4bb25-60a8-47d2-806c-c0e4a7e119c0.png)](https://m.facebook.com/newubcconfessions/photos/8193when-youre-a-first-year-cpsc-student-and-people-ask-you-what-languages-youre/1720823007935985/)
 
 
@@ -102,9 +102,11 @@ Here is a sample of these functions/data structures being used in my assignment
 ### Functional Programming
 ### Object Orientation
 Racket supports OO programming, however it is rarely used as it counter-acts the functional programming of Racket. Functions get tucked away inside data structures. Since Racket relies heavily on functional programming, OO is not often practiced.
+
 ## Under-the-hood 🚚 
 The Racket BC Runtime system is implemented in C. Racket is compiled and has its own runtime system. [Racket uses both malloc and has a garbage collection.](https://docs.racket-lang.org/inside/im_memoryalloc.html#:~:text=Garbage%20collection%20can%20occur%20during,Types%20never%20trigger%20a%20collection.) Different places manage allocation separately.  [Supports higher-order software contracts and safe gradual typing.](https://racket-lang.org/#:~:text=Racket%20is%20the%20first%20language,tools%20to%20harden%20their%20software.&text=Racket%20comes%20with%20support%20for%20major%20editors.) 
+
 ## Final Thoughts and References 💭 
 Racket is not popular for commercial software development, so it is not essential for a career in coding. Since there are many other languages that are more simple and practical, I don't see myself researching Racket any further. The assignments were fun because it wasn't syntax I was used to, which made for an interesting challenge. There was much more problem solving/trial and error compared to other blocks in this class. <br />
-References<br />
+**References**<br />
 [Coding examples]((https://learnxinyminutes.com/docs/racket/))
