@@ -39,7 +39,7 @@ If statements only execute one argument if true and one if false. In conditional
       [else 'ok]) 
 ```
 **ITERATION** <br/>
-One thing that frustrated me the most with Racket was that making my own recursion method was easier than attempting to use the built in iteration methods. While loops can be made by using tail recursion, and there are predefined for loops. For-loops only supports iteration over sequences. Here is an example of a recursion "loop" I did in my assignment.
+One thing that frustrated me the most with Racket was that making my own recursion method was easier than attempting to use the built in iteration methods. "While loops" can be made by using tail recursion, and "for loops" are predefined. For-loops support iteration over sequences. Here is an example of a recursion "loop" I did in my assignment.
 ```racket
 (define (looplist i n)
      (cond [(> i n)'()]
