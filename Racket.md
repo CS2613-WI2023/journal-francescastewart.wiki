@@ -1,5 +1,5 @@
 # 🏸 Summary of Racket 🏸 
-Racket is mostly known for its macro system which extends the syntax of Racket, and enabled the user to create embedded and domain-specific languages. <br />
+[Racket is a modern version of Lisp and Scheme. It is used for scripting, CS education, and general-purpose programming.](https://exercism.org/tracks/racket) Racket is mostly known for its macro system which extends the syntax of Racket, and enabled the user to create embedded and domain-specific languages. <br />
 [![Screen Shot 2023-02-27 at 8 14 18 PM](https://user-images.githubusercontent.com/114447265/221720770-32c4bb25-60a8-47d2-806c-c0e4a7e119c0.png)](https://m.facebook.com/newubcconfessions/photos/8193when-youre-a-first-year-cpsc-student-and-people-ask-you-what-languages-youre/1720823007935985/)
 
 
@@ -99,14 +99,25 @@ Here is a sample of these functions/data structures being used in my assignment
          (list "red" "orange" "yellow" "green" "blue" "purple")))
 ```
 ## Programming Paradigms 💻 
+[Racket supports multiple paradigms](https://github.com/topics/racket-lang) 
+* Functional Programming
+* Object-Oriented Programming
+* Functional Reactive Programming
+* Language Oriented Programming <br/>
 ### Functional Programming
+[Functional programming is a paradigm where you model everything as a result of a function that avoids changing state and mutating data.](https://www.freecodecamp.org/news/functional-reactive-programming-frp-imperative-vs-declarative-vs-reactive-style-84878272c77f/) [Racket treats functions, variables and numbers in a way very similar to math, which makes comprehending program behavior easier for students with little to no programming background.](https://bootstrapworld.org/blog/software/FunctionalLanguages.shtml#:~:text=Racket%20is%20what%20is%20called,little%20to%20no%20programming%20background.)
 ### Object Orientation
 Racket supports OO programming, however it is rarely used as it counter-acts the functional programming of Racket. Functions get tucked away inside data structures. Since Racket relies heavily on functional programming, OO is not often practiced.
+### Functional Reactive Programming
+[Functional Reactive Programming is the combination of functional and reactive paradigms. This means Racket is reacting to data using the functional paradigm. Functional Reactive Programming changes how you build your projects and the way you think about your projects.](https://www.freecodecamp.org/news/functional-reactive-programming-frp-imperative-vs-declarative-vs-reactive-style-84878272c77f/)Racket has its own documentation describing how to use functional reactive programming, and it can be found [here](https://docs.racket-lang.org/kinda-ferpy/index.html).
+
+### Language-Oriented Programming
+[Language-oriented programming when the language itself is a building block with the same purpose as objects and modules.](https://en.wikipedia.org/wiki/Language-oriented_programming) The programmer has the ability to create one or more domain-specific languages, and solves the problem using those languages. Racket uses this with its powerful macros and parsing libraries.
 
 ## Under-the-hood 🚚 
 The Racket BC Runtime system is implemented in C. Racket is compiled and has its own runtime system. [Racket uses both malloc and has a garbage collection.](https://docs.racket-lang.org/inside/im_memoryalloc.html#:~:text=Garbage%20collection%20can%20occur%20during,Types%20never%20trigger%20a%20collection.) Different places manage allocation separately.  [Supports higher-order software contracts and safe gradual typing.](https://racket-lang.org/#:~:text=Racket%20is%20the%20first%20language,tools%20to%20harden%20their%20software.&text=Racket%20comes%20with%20support%20for%20major%20editors.) 
 
 ## Final Thoughts and References 💭 
-Racket is not popular for commercial software development, so it is not essential for a career in coding. Since there are many other languages that are more simple and practical, I don't see myself researching Racket any further. The assignments were fun because it wasn't syntax I was used to, which made for an interesting challenge. There was much more problem solving/trial and error compared to other blocks in this class. <br />
+Racket is not popular for commercial software development, so it is not essential for a career in coding. Since there are many other languages that are more simple and practical, I don't see myself researching Racket any further. The assignments were fun because it wasn't syntax I was used to, which made for an interesting challenge. There was much more problem solving/trial and error compared to other blocks in this class. Overall, Racket has been a big racket (pun intended). <br />
 **References**<br />
 [Coding examples]((https://learnxinyminutes.com/docs/racket/))
