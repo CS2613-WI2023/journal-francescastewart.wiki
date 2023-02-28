@@ -43,10 +43,22 @@ Lists also have lots of predefined functions
  * count
  * take
  * drop
- * member _Used to check if an item is in a list, returns either #f or the list from the element found to the end._
- * foldl _similar to map, returns the values in a way determined by the procedure called._
+ * member  _Checks if an item is in a list, returns either #f or the list from the element found to the end._
+ * foldl  _Similar to map, returns the values in a way determined by the procedure called._
  * foldr
+ * For more list functions, [click here](https://docs.racket-lang.org/reference/pairs.html) <br />
+Here is a sample of these functions/data structures being used in my assignment
+```racket
+(define (common-elements candidates)
+  (define (parse-thru can restcan)
+    (filter (lambda (x) (member x can)) restcan))
+  (foldl parse-thru (car candidates) (cdr candidates)))
 
+(define (rainbow a)
+  (map (lambda (color)
+         (colorize a color))
+         (list "red" "orange" "yellow" "green" "blue" "purple")))
+```
 ## Programming Paradigms 💻 
 ### Functional Programming
 ### Object Orientation
