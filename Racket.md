@@ -124,7 +124,7 @@ The Racket BC Runtime system is implemented in C. Racket is compiled and has its
 ## Final Thoughts and References 💭 
 [<img width="500" alt="Screen Shot 2023-02-28 at 11 09 06 AM" src="https://user-images.githubusercontent.com/114447265/221894652-6c01973c-748e-4495-bfb9-d14516c4fb35.png">](http://www.quickmeme.com/meme/3r462p)
 
-Racket is not popular for commercial software development, so it is not essential for a career in coding. Since there are many other languages that are more simple and practical, I don't see myself researching Racket any further. The assignments were fun because it wasn't syntax I was used to, which made for an interesting challenge. There was much more problem solving/trial and error compared to other blocks in this class. Overall, Racket has been a big racket (pun intended). <br />
+Racket is not popular for commercial software development, so it is not essential for a career in coding. There were not as many resources for Racket compared to Python and Javascript, which made learning the language and writing this journal entry challenging. Since there are many other languages that are more simple and practical, I don't see the point in researching Racket any further. The assignments were fun because it wasn't syntax I was used to, which made for an interesting challenge. There was much more problem solving/trial and error compared to other blocks in this class. Overall, Racket has been a big racket (pun intended). <br />
 
 **References**<br />
 [Coding examples](https://learnxinyminutes.com/docs/racket/)
