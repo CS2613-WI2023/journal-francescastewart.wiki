@@ -6,4 +6,4 @@
 ***
 [Racket](https://github.com/CS2613-WI2023/journal-francescastewart/wiki/Racket#racket)
 ***
-Matlab
+[Matlab](https://github.com/CS2613-WI2023/journal-francescastewart/wiki/Matlab#summary-of-matlab)
