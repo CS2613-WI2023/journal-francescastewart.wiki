@@ -1,5 +1,5 @@
 # 🧪 Summary of Matlab 🧪  
-Matlab is a language popularized by engineers and scientists because of its mathematical capabilities. Matlab is most powerful when analyzing and visualizing data, and does this in a user-friendly environment. It's extensive list of libraries are written by scientists and engineers. <br/>
+Matlab is a language popularized by engineers and scientists because of its mathematical capabilities. Matlab is most powerful when analyzing and visualizing data, and does this in a user-friendly environment. It has an extensive list of libraries written by scientists and engineers. <br/>
 [![matlabmeme2](https://user-images.githubusercontent.com/114447265/228384133-aa7f2661-8c56-4723-b374-ca13c5e4dba2.jpeg)](https://www.meme-arsenal.com/en/create/meme/1562731)
 ## Syntax & Semantics 📄 
 
