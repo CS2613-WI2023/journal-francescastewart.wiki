@@ -2,10 +2,32 @@
 Matlab is a language popularized by engineers and scientists because of its mathematical capabilities. Matlab is most powerful when analyzing and visualizing data, and does this in a user-friendly environment. It has an extensive list of libraries written by scientists and engineers. <br/>
 [![matlabmeme2](https://user-images.githubusercontent.com/114447265/228384133-aa7f2661-8c56-4723-b374-ca13c5e4dba2.jpeg)](https://www.meme-arsenal.com/en/create/meme/1562731)
 ## Syntax & Semantics 📄 
+The following is a table of commonly used an helpful operators:<br />
+[![Screen Shot 2023-03-28 at 8 23 19 PM](https://user-images.githubusercontent.com/114447265/228388720-41718280-a514-4e61-aefe-f09ec396f042.png)](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
+
+[![Screen Shot 2023-03-28 at 8 23 44 PM](https://user-images.githubusercontent.com/114447265/228388758-47c07e45-5874-45e3-86af-f69f73f7aa03.png)](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
+### Loops
+Here is an example of a loop from my assignment. Here I am reading the row/column of a matrix to separate x and y values.
+```Matlab
+for i = 1:n
+    for j = 1:m
+        if j == 1
+            x = [x ; (M(i,j))];
+        else
+            y = [y ; (M(i,j))];
+        end
+    end
+end
+``` 
+
 
 ## Data Structures 🧬 
 [![matlabmeme3](https://user-images.githubusercontent.com/114447265/228384297-1f51c88b-3434-4647-b60b-e645b8bab8a9.jpeg)](https://9gag.com/tag/matlab/fresh)<br />
 [Matlab is an array-based programming language](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html) which allows for easy manipulation of arrays. The most used data structures in Matlab are structure arrays, matrices, and dictionaries. An odd feature of Matlab's array's is that they start at index 1 instead of 0 like most languages.
+To read a portion of a matrix, use the ':' symbol:
+```matlab
+curve1x = [x(6:25)];
+```
 
 ## Supported Paradigms 🔬 
 Matlab is a multi-paradigm programming language and supports the following:
