@@ -6,6 +6,12 @@ The following is a table of commonly used an helpful operators:<br />
 [![Screen Shot 2023-03-28 at 8 23 19 PM](https://user-images.githubusercontent.com/114447265/228388720-41718280-a514-4e61-aefe-f09ec396f042.png)](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
 
 [![Screen Shot 2023-03-28 at 8 23 44 PM](https://user-images.githubusercontent.com/114447265/228388758-47c07e45-5874-45e3-86af-f69f73f7aa03.png)](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
+### Functions
+Matlab has an arsenal of functions. This makes using matlab SO much easier. The hard part is finding the correct function to use. Here are a list of some functions that I used in my assignment:<br />
+* plot() _plots the arguments onto a graph_
+* pie() _creates a piechart_
+* pdist() _calculates the distance between a pair of points_
+* abs() _gets the absolute value of its arguement_
 ### Loops
 Here is an example of a loop from my assignment. Here I am reading the row/column of a matrix to separate x and y values.
 ```Matlab
@@ -24,9 +30,15 @@ end
 ## Data Structures 🧬 
 [![matlabmeme3](https://user-images.githubusercontent.com/114447265/228384297-1f51c88b-3434-4647-b60b-e645b8bab8a9.jpeg)](https://9gag.com/tag/matlab/fresh)<br />
 [Matlab is an array-based programming language](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html) which allows for easy manipulation of arrays. The most used data structures in Matlab are structure arrays, matrices, and dictionaries. An odd feature of Matlab's array's is that they start at index 1 instead of 0 like most languages.
-To read a portion of a matrix, use the ':' symbol:
+<br />
+To read a portion of a matrix, use the ':' symbol, to add to an existing matrix, use the ';' symbol:
 ```matlab
 curve1x = [x(6:25)];
+curve1x = [curve1x ; x(1:5)];
+```
+The size(M) method returns a pair of numbers to represent the # of rows and columns in the matrix.
+```matlab
+[n,m]= size(M);
 ```
 
 ## Supported Paradigms 🔬 
