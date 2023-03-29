@@ -36,6 +36,9 @@ for i = 1:n
     end
 end
 ``` 
+### Comparisons
+You can either use the & | ~ symbols for boolean comparisons, or Matlab provides equivalent and() or() not() functions.
+[<img width="310" alt="Screen Shot 2023-03-28 at 11 08 02 PM" src="https://user-images.githubusercontent.com/114447265/228407998-8f62d318-c69e-4b60-ab1e-0becf613e212.png">](http://www.ece.northwestern.edu/local-apps/matlabhelp/techdoc/ref/logicaloperators_01.html#:~:text=Logical%20Operators%2C%20Element%2Dwise%20%26%20%7C%20~%20(MATLAB%20Functions)&text=The%20symbols%20%26%20%2C%20%7C%20%2C%20and,representing%20logical%20true%20(%20T%20).)
 ## Data Structures 🧬 
 [![matlabmeme3](https://user-images.githubusercontent.com/114447265/228384297-1f51c88b-3434-4647-b60b-e645b8bab8a9.jpeg)](https://9gag.com/tag/matlab/fresh)<br />
 [Matlab is an array-based programming language](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html) which allows for easy manipulation of arrays. All variables of all data types in MATLAB are multidimensional arrays. A vector is a one-dimensional array and a matrix is a two-dimensional array. The most used data structures in Matlab are structure arrays, matrices, and vectors. An odd feature of Matlab's array's is that they start at index 1 instead of 0 like most languages.
