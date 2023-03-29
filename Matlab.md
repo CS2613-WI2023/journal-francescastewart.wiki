@@ -38,7 +38,7 @@ end
 ``` 
 ## Data Structures 🧬 
 [![matlabmeme3](https://user-images.githubusercontent.com/114447265/228384297-1f51c88b-3434-4647-b60b-e645b8bab8a9.jpeg)](https://9gag.com/tag/matlab/fresh)<br />
-[Matlab is an array-based programming language](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html) which allows for easy manipulation of arrays. The most used data structures in Matlab are structure arrays, matrices, and dictionaries. An odd feature of Matlab's array's is that they start at index 1 instead of 0 like most languages.
+[Matlab is an array-based programming language](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html) which allows for easy manipulation of arrays. All variables of all data types in MATLAB are multidimensional arrays. A vector is a one-dimensional array and a matrix is a two-dimensional array. The most used data structures in Matlab are structure arrays, matrices, and vectors. An odd feature of Matlab's array's is that they start at index 1 instead of 0 like most languages.
 <br />
 To read a portion of a matrix, use the ':' symbol, to add to an existing matrix, use the ';' symbol:
 ```matlab
@@ -57,10 +57,11 @@ Matlab is a multi-paradigm programming language and supports the following:
 * Object Oriented Programming
 * Procedural Programming
 ## Under-the-hood 🏎️ 
-[Matlab is a scripting language](https://spie.org/samples/TT111.pdf)[that is interpreted](https://www.mathworks.com/matlabcentral/answers/358105-is-matlab-a-compiler#:~:text=No%2C%20Matlab%20is%20not%20a,base%20of%20what%20is%20executed.) and executed by the Matlab interpreter. When allocating space in memory for variables, [Matlab does have a garbage collector and uses a Java Native Interface to do so. But until the Java wrapper object is deleted, the resources allocated in Matlab Runtime are also not deleted.](https://www.mathworks.com/help/compiler_sdk/java/managing-native-resources.html)
+[Matlab is a scripting language](https://spie.org/samples/TT111.pdf)[that is interpreted](https://www.mathworks.com/matlabcentral/answers/358105-is-matlab-a-compiler#:~:text=No%2C%20Matlab%20is%20not%20a,base%20of%20what%20is%20executed.) and executed by the Matlab interpreter. It interfaces with programs written in other languages, [including C, C++, Java, and FORTRAN.](https://www.tutorialspoint.com/matlab/matlab_overview.htm) When allocating space in memory for variables, [Matlab does have a garbage collector and uses a Java Native Interface to do so. But until the Java wrapper object is deleted, the resources allocated in Matlab Runtime are also not deleted.](https://www.mathworks.com/help/compiler_sdk/java/managing-native-resources.html)
 ## Final Thoughts & References 🧑‍🔬 
 [![matlabmeme](https://user-images.githubusercontent.com/114447265/228385472-d3973159-b8c5-4af2-b1cb-1d8a8beb2f9d.jpeg)](https://www.facebook.com/matlabshitposts/)<br/>
 Matlab's simplicity makes it easy to pick up and would be a great first programming language. Compared to other languages, reading files and extracting their data in Matlab is a breeze! Some downfalls about Matlab that I noticed was that there were very little resources online. There were plenty of forms that explained problems/algorithms, but it was hard to find basic syntax questions or tutorials. Thankfully, the [Matlab website](https://www.mathworks.com/products/matlab.html) has plenty of documentation. Overall I did enjoy Matlab and see myself using it again.<br />
 References<br />
-[Matlab - MATHWORKS](https://www.mathworks.com/help/matlab/ref/polyfit.html)
+[Matlab - MATHWORKS](https://www.mathworks.com/help/matlab/ref/polyfit.html)<br />
+[TutorialsPoint](https://www.tutorialspoint.com/matlab/matlab_loops.htm)
 
