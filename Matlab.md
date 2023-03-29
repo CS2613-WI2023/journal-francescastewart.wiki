@@ -2,18 +2,26 @@
 Matlab is a language popularized by engineers and scientists because of its mathematical capabilities. Matlab is most powerful when analyzing and visualizing data, and does this in a user-friendly environment. It has an extensive list of libraries written by scientists and engineers. <br/>
 [![matlabmeme2](https://user-images.githubusercontent.com/114447265/228384133-aa7f2661-8c56-4723-b374-ca13c5e4dba2.jpeg)](https://www.meme-arsenal.com/en/create/meme/1562731)
 ## Syntax & Semantics 📄 
+### Variables
+[In Matlab every variable is either an array or a matrix.](https://www.tutorialspoint.com/matlab/matlab_variables.htm) You do not have to assign a data type to a variable. If an expression returns a result but is not assigned to a variable, Matlab will automatically assign the answer to a variable named 'ans'.
+```matlab
+x = 5;
+y = x + 5;
+x + y % this will make ans = 15
+a = 1; b = 2 ; c = a + b ; %this is valid, you can have multiple assignments on the same line.
+```
 The following is a table of commonly used an helpful operators:<br />
 [![Screen Shot 2023-03-28 at 8 23 19 PM](https://user-images.githubusercontent.com/114447265/228388720-41718280-a514-4e61-aefe-f09ec396f042.png)](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
-
 [![Screen Shot 2023-03-28 at 8 23 44 PM](https://user-images.githubusercontent.com/114447265/228388758-47c07e45-5874-45e3-86af-f69f73f7aa03.png)](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
 ### Functions
-Matlab has an arsenal of functions. This makes using matlab SO much easier. The hard part is finding the correct function to use. Here are a list of some functions that I used in my assignment:<br />
+Matlab has an arsenal of functions. This makes using Matlab SO much easier. The hard part is finding the correct function to use. Here are a list of some functions that I used in my assignment:<br />
 * plot() _plots the arguments onto a graph_
 * pie() _creates a piechart_
 * pdist() _calculates the distance between a pair of points_
-* abs() _gets the absolute value of its arguement_
-### Loops
-Here is an example of a loop from my assignment. Here I am reading the row/column of a matrix to separate x and y values.
+* abs() _gets the absolute value of its argument
+### Loops & Decisions
+Matlab has if, else, else-if, and switch statements for decision making and for and while loops for iteration.
+Here is an example of both an if-statement and a loop from my assignment. Here I am reading the row/column of a matrix to separate x and y values.
 ```Matlab
 for i = 1:n
     for j = 1:m
