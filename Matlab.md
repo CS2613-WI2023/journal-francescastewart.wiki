@@ -12,7 +12,7 @@ a = 1; b = 2 ; c = a + b ; %this is valid, you can have multiple assignments on 
 ```
 The following is a table of commonly used an helpful operators:<br />
 [![Screen Shot 2023-03-28 at 8 23 19 PM](https://user-images.githubusercontent.com/114447265/228388720-41718280-a514-4e61-aefe-f09ec396f042.png)](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
-[![Screen Shot 2023-03-28 at 8 23 44 PM](https://user-images.githubusercontent.com/114447265/228388758-47c07e45-5874-45e3-86af-f69f73f7aa03.png)](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
+[<img width="639" alt="Screen Shot 2023-03-28 at 10 52 15 PM" src="https://user-images.githubusercontent.com/114447265/228405890-0e2b9b93-89e0-46c7-aa1d-9b816654983e.png">](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
 ### Functions
 Matlab has an arsenal of functions. This makes using Matlab SO much easier. The hard part is finding the correct function to use. Here are a list of some functions that I used in my assignment:<br />
 * plot() _plots the arguments onto a graph_
