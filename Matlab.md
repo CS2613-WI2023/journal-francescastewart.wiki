@@ -22,6 +22,8 @@ Matlab has an arsenal of functions. This makes using Matlab SO much easier. The 
 * max() 
 * min()
 * polyfit(x, y, n) _returns the coefficients for a polynomial p(x) of degree n that is a best fit (in a least-squares sense) for the data in y_
+*mode() _finds most frequent value in a categorical array or double array_
+
 ### Loops & Decisions
 Matlab has if, else, else-if, and switch statements for decision making and for and while loops for iteration.
 Here is an example of both an if-statement and a loop from my assignment. Here I am reading the row/column of a matrix to separate x and y values.
@@ -37,7 +39,7 @@ for i = 1:n
 end
 ``` 
 ### Comparisons
-You can either use the & | ~ symbols for boolean comparisons, or Matlab provides equivalent and() or() not() functions.
+You can either use the & | ~ symbols for boolean comparisons, or Matlab provides equivalent and() or() not() functions.<br/>
 [<img width="310" alt="Screen Shot 2023-03-28 at 11 08 02 PM" src="https://user-images.githubusercontent.com/114447265/228407998-8f62d318-c69e-4b60-ab1e-0becf613e212.png">](http://www.ece.northwestern.edu/local-apps/matlabhelp/techdoc/ref/logicaloperators_01.html#:~:text=Logical%20Operators%2C%20Element%2Dwise%20%26%20%7C%20~%20(MATLAB%20Functions)&text=The%20symbols%20%26%20%2C%20%7C%20%2C%20and,representing%20logical%20true%20(%20T%20).)
 ## Data Structures 🧬 
 [![matlabmeme3](https://user-images.githubusercontent.com/114447265/228384297-1f51c88b-3434-4647-b60b-e645b8bab8a9.jpeg)](https://9gag.com/tag/matlab/fresh)<br />
