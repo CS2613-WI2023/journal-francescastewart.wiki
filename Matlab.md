@@ -21,7 +21,7 @@ Matlab has an arsenal of functions. This makes using Matlab SO much easier. The 
 * abs() _gets the absolute value of its argument
 * max() 
 * min()
-* polyfit(x, y, n) _returns the coefficients for a polynomial p(x) of degree n that is a best fit (in a least-squares sense) for the data in y_
+* polyfit(x, y, n) _returns the coefficients for a polynomial p(x) of degree n that is a best fit (in a least-squares sense) for the data in y_<br />
 * mode() _finds most frequent value in a categorical array or double array_
 
 ### Loops & Decisions
